@@ -15,7 +15,7 @@ Open http://localhost:3000
 
 - Public site: https://family-testing.com
 - Staff admin: https://family-testing.com/admin/
-- Admin password: `fts2026`
+- Admin password: set `ADMIN_PASSWORD` in the host environment (do not commit a password)
 
 ## Structure
 

@@ -22,7 +22,7 @@ Open http://localhost:3000
 |---|---|
 | Website | https://family-testing.com |
 | Staff admin | https://family-testing.com/admin/ |
-| Password | `fts2026` |
+| Password | set `ADMIN_PASSWORD` in the host environment (do not commit a password) |
 
 ## Printable documents (admin only)
 

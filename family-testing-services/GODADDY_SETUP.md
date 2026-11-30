@@ -33,7 +33,7 @@ GoDaddy usually does this automatically when domain + hosting are on the same ac
 | | |
 |---|---|
 | **Admin URL** | `https://yourdomain.com/admin/` |
-| **Password** | `fts2026` |
+| **Password** | `ADMIN_PASSWORD` |
 
 ## Free alternative (no GoDaddy needed)
 

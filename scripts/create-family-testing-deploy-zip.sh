@@ -21,7 +21,7 @@ Self-contained — no monorepo, no pnpm workspaces.
 ## GoDaddy runs: npm install → npm run build → npm start
 
 - Website: https://family-testing.com
-- Admin: https://family-testing.com/admin/ (password: fts2026)
+- Admin: https://family-testing.com/admin/ (set `ADMIN_PASSWORD` in the host environment (do not commit a password))
 EOF
 
 cp "$DEST/README.md" "$ROOT/family-testing-deploy/README.md" 2>/dev/null || true

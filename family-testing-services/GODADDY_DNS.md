@@ -30,7 +30,7 @@ Your site files deploy automatically to GitHub Pages. You only need to connect t
 
 - **https://family-testing.com**
 - **https://www.family-testing.com**
-- **Staff admin:** https://family-testing.com/admin/ · password: `fts2026`
+- **Staff admin:** https://family-testing.com/admin/ · password: set `ADMIN_PASSWORD` in the host environment (do not commit a password)
 
 ## If you bought GoDaddy Web Hosting (not just the domain)
 

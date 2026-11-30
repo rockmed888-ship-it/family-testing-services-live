@@ -11,5 +11,5 @@
 ## Staff documents
 
 - **Admin:** https://mirrorpathai.com/admin/
-- **Password:** `fts2026`
+- **Password:** `ADMIN_PASSWORD`
 - Proof of testing and negative results are separate printable documents inside admin.

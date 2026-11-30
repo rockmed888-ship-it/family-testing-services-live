@@ -36,7 +36,7 @@
 |------|-----|
 | Public site | https://mirrorpathai.com |
 | Staff admin | https://mirrorpathai.com/admin/ |
-| Admin password | `fts2026` |
+| Admin password | set `ADMIN_PASSWORD` in the host environment (do not commit a password) |
 
 ## Troubleshooting
 
